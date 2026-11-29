@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Researcher
+type: researcher
+description: 'A member of the academic staff. Professor Sage knows each researcher and their interests.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

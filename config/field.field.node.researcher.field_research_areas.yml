@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_research_areas
+    - node.type.researcher
+    - taxonomy.vocabulary.research_area
+id: node.researcher.field_research_areas
+field_name: field_research_areas
+entity_type: node
+bundle: researcher
+label: 'Research areas'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      research_area: research_area
+    sort:
+      field: weight
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

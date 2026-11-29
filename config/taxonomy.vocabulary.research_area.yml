@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Research areas'
+vid: research_area
+description: 'What the university researches. Professor Sage offers them as topics to talk about.'
+weight: 0
+new_revision: false

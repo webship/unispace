@@ -1,0 +1,67 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - display_builder.profile.default
+  module:
+    - ui_patterns
+id: university_student
+admin_label: Student
+category: 'University Space'
+frontend: false
+weight: -6
+profile: default
+sources:
+  -
+    node_id: university_student_layout
+    source_id: component
+    source:
+      component:
+        component_id: 'webdashboard:dashboard_two_one'
+        props:
+          reverse:
+            source_id: checkbox
+            source:
+              value: false
+        slots:
+          one:
+            sources:
+              -
+                node_id: university_student_welcome
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:welcome'
+                  'webdashboard_item:welcome':
+                    label: ''
+                    label_display: '0'
+          two:
+            sources:
+              -
+                node_id: university_student_university_publications_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: 'New publications'
+                    label_display: visible
+                    view: 'university_publications:embed_1'
+          three:
+            sources:
+              -
+                node_id: university_student_university_courses_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: Courses
+                    label_display: visible
+                    view: 'university_courses:embed_1'
+              -
+                node_id: university_student_university_programmes_embed_1
+                source_id: block
+                source:
+                  plugin_id: 'webdashboard_item:view_embed'
+                  'webdashboard_item:view_embed':
+                    label: Programmes
+                    label_display: visible
+                    view: 'university_programmes:embed_1'

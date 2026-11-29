@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1cbcf18d-ca88-4cfe-b295-550e1db89ea7
+  bundle: research_project
+  default_langcode: en
+  depends:
+    f5e21fdf-2b33-4507-b317-e0041b3217e3: node
+    8efeaed0-203c-4e88-a277-832dae166875: node
+    ef02f18c-ddb7-478b-94d3-cca99a67c2ad: node
+    8e0d12d4-0f3c-4fc0-9d21-988061594e46: taxonomy_term
+    66658208-85d4-4cc7-9ec7-308f72e9d06e: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'First-year success'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /first-year-success
+      langcode: en
+  body:
+    -
+      value: '<p>What helps students in their first year, and how to notice early when someone needs help.</p>'
+      format: content_format
+      summary: ''
+  field_department:
+    -
+      entity: f5e21fdf-2b33-4507-b317-e0041b3217e3
+  field_end_date:
+    -
+      value: '2027-08-31'
+  field_funding:
+    -
+      value: 'University teaching fund'
+  field_researchers:
+    -
+      entity: 8efeaed0-203c-4e88-a277-832dae166875
+    -
+      entity: ef02f18c-ddb7-478b-94d3-cca99a67c2ad
+  field_start_date:
+    -
+      value: '2025-09-01'
+  field_research_areas:
+    -
+      entity: 8e0d12d4-0f3c-4fc0-9d21-988061594e46
+    -
+      entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e

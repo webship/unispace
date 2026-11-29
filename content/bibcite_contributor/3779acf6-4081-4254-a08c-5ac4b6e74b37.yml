@@ -1,0 +1,12 @@
+_meta:
+  version: '1.0'
+  entity_type: bibcite_contributor
+  uuid: 3779acf6-4081-4254-a08c-5ac4b6e74b37
+  default_langcode: en
+default:
+  first_name:
+    -
+      value: Ana
+  last_name:
+    -
+      value: García

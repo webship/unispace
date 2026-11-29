@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d536386f-acd9-4389-8d32-79b97cd710e9
+  bundle: course
+  default_langcode: en
+  depends:
+    f20cf2e2-f5b0-46c7-88d4-7af7bd901eb7: node
+    9bd85845-0155-4e4d-8855-07e5a9f8487c: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Introduction to Programming'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /introduction-programming
+      langcode: en
+  body:
+    -
+      value: '<p>Writing your first programs: values, loops, functions and testing.</p>'
+      format: content_format
+      summary: ''
+  field_course_code:
+    -
+      value: 'CS 101'
+  field_credits:
+    -
+      value: 6
+  field_lecturers:
+    -
+      entity: f20cf2e2-f5b0-46c7-88d4-7af7bd901eb7
+  field_programmes:
+    -
+      entity: 9bd85845-0155-4e4d-8855-07e5a9f8487c
+  field_semester:
+    -
+      value: autumn

@@ -1,0 +1,40 @@
+_meta:
+  version: '1.0'
+  entity_type: bibcite_reference
+  uuid: cf4b351c-0da9-480d-bc72-9420c9bb09ae
+  bundle: book
+  default_langcode: en
+  depends:
+    833d3c04-71be-4ab6-b36b-465ed70d9d78: bibcite_contributor
+    d71821fb-d132-418c-8afb-b85bd5fa5b8d: bibcite_contributor
+default:
+  revision_user:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  title:
+    -
+      value: 'Green computing: a practical guide'
+  uid:
+    -
+      target_id: 0
+  author:
+    -
+      category: primary
+      role: author
+      entity: 833d3c04-71be-4ab6-b36b-465ed70d9d78
+    -
+      category: primary
+      role: author
+      entity: d71821fb-d132-418c-8afb-b85bd5fa5b8d
+  bibcite_year:
+    -
+      value: 2024
+  bibcite_publisher:
+    -
+      value: 'University Press'
+  bibcite_place_published:
+    -
+      value: London

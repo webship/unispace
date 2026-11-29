@@ -1,0 +1,53 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.researcher.field_about
+    - field.field.node.researcher.field_academic_title
+    - field.field.node.researcher.field_account
+    - field.field.node.researcher.field_department
+    - field.field.node.researcher.field_profile_links
+    - field.field.node.researcher.field_research_areas
+    - node.type.researcher
+  module:
+    - options
+    - user
+id: node.researcher.teaser
+targetEntityType: node
+bundle: researcher
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_academic_title:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_department:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_research_areas:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_about: true
+  field_account: true
+  field_profile_links: true
+  links: true

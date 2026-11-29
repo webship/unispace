@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: bibcite_reference
+  uuid: 366ca186-f463-4261-a2de-818ef76c4096
+  bundle: journal_article
+  default_langcode: en
+  depends:
+    d71821fb-d132-418c-8afb-b85bd5fa5b8d: bibcite_contributor
+    833d3c04-71be-4ab6-b36b-465ed70d9d78: bibcite_contributor
+default:
+  revision_user:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  title:
+    -
+      value: 'Small models, big savings: energy use in machine learning'
+  uid:
+    -
+      target_id: 0
+  author:
+    -
+      category: primary
+      role: author
+      entity: d71821fb-d132-418c-8afb-b85bd5fa5b8d
+    -
+      category: primary
+      role: author
+      entity: 833d3c04-71be-4ab6-b36b-465ed70d9d78
+  bibcite_year:
+    -
+      value: 2026
+  bibcite_secondary_title:
+    -
+      value: 'Computing and Society'
+  bibcite_volume:
+    -
+      value: '3'
+  bibcite_issue:
+    -
+      value: '1'
+  bibcite_pages:
+    -
+      value: 1-18

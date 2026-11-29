@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b031e08f-6463-43e6-9f67-c55d6a2c17cb
+  bundle: research_project
+  default_langcode: en
+  depends:
+    2d117d38-b04a-486a-8c98-09b2673d5449: node
+    ef02f18c-ddb7-478b-94d3-cca99a67c2ad: node
+    f20cf2e2-f5b0-46c7-88d4-7af7bd901eb7: node
+    66658208-85d4-4cc7-9ec7-308f72e9d06e: taxonomy_term
+    0c460fa3-00fa-46c7-9b98-663c28fd24a7: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Energy-efficient AI'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /energy-efficient-ai
+      langcode: en
+  body:
+    -
+      value: '<p>Smaller machine learning models that need far less energy and do the same job.</p>'
+      format: content_format
+      summary: ''
+  field_department:
+    -
+      entity: 2d117d38-b04a-486a-8c98-09b2673d5449
+  field_end_date:
+    -
+      value: '2029-02-28'
+  field_funding:
+    -
+      value: 'Industry partnership'
+  field_researchers:
+    -
+      entity: ef02f18c-ddb7-478b-94d3-cca99a67c2ad
+    -
+      entity: f20cf2e2-f5b0-46c7-88d4-7af7bd901eb7
+  field_start_date:
+    -
+      value: '2026-03-01'
+  field_research_areas:
+    -
+      entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+    -
+      entity: 0c460fa3-00fa-46c7-9b98-663c28fd24a7

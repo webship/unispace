@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_researchers
+    - node.type.research_project
+    - node.type.researcher
+id: node.research_project.field_researchers
+field_name: field_researchers
+entity_type: node
+bundle: research_project
+label: Researchers
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      researcher: researcher
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

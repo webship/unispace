@@ -1,0 +1,40 @@
+_meta:
+  version: '1.0'
+  entity_type: bibcite_reference
+  uuid: ea857f3e-ab38-41d9-b54f-697f4c4a5568
+  bundle: conference_paper
+  default_langcode: en
+  depends:
+    025218d8-5b96-49f0-b28a-c1b1f29293be: bibcite_contributor
+    d71821fb-d132-418c-8afb-b85bd5fa5b8d: bibcite_contributor
+default:
+  revision_user:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  title:
+    -
+      value: 'Early signals of student success in online courses'
+  uid:
+    -
+      target_id: 0
+  author:
+    -
+      category: primary
+      role: author
+      entity: 025218d8-5b96-49f0-b28a-c1b1f29293be
+    -
+      category: primary
+      role: author
+      entity: d71821fb-d132-418c-8afb-b85bd5fa5b8d
+  bibcite_year:
+    -
+      value: 2025
+  bibcite_secondary_title:
+    -
+      value: 'Proceedings of the International Conference on Learning Analytics'
+  bibcite_pages:
+    -
+      value: 201-210

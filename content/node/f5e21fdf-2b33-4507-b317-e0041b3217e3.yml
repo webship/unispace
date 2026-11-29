@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f5e21fdf-2b33-4507-b317-e0041b3217e3
+  bundle: department
+  default_langcode: en
+  depends:
+    8efeaed0-203c-4e88-a277-832dae166875: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: Education
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /education
+      langcode: en
+  field_about:
+    -
+      value: '<p>Teacher education, and research on how people learn, at school and online.</p>'
+      format: content_format
+  field_head:
+    -
+      entity: 8efeaed0-203c-4e88-a277-832dae166875

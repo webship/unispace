@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 128576aa-7b35-40ca-8679-c7c42f03c876
+  bundle: course
+  default_langcode: en
+  depends:
+    8efeaed0-203c-4e88-a277-832dae166875: node
+    8489b397-7e6d-44fb-a2fd-6c3df32fe5ff: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Learning with Technology'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /learning-technology
+      langcode: en
+  body:
+    -
+      value: '<p>Using technology in the classroom well: what helps learning and what gets in the way.</p>'
+      format: content_format
+      summary: ''
+  field_course_code:
+    -
+      value: 'ED 230'
+  field_credits:
+    -
+      value: 5
+  field_lecturers:
+    -
+      entity: 8efeaed0-203c-4e88-a277-832dae166875
+  field_programmes:
+    -
+      entity: 8489b397-7e6d-44fb-a2fd-6c3df32fe5ff
+  field_semester:
+    -
+      value: spring

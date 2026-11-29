@@ -1,0 +1,12 @@
+_meta:
+  version: '1.0'
+  entity_type: bibcite_contributor
+  uuid: 833d3c04-71be-4ab6-b36b-465ed70d9d78
+  default_langcode: en
+default:
+  first_name:
+    -
+      value: Lukas
+  last_name:
+    -
+      value: Weber

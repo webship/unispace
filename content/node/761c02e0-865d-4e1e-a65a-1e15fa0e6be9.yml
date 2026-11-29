@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 761c02e0-865d-4e1e-a65a-1e15fa0e6be9
+  bundle: department
+  default_langcode: en
+  depends:
+    fa1a1fc2-6ae8-4801-b6ee-55969869a894: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Environmental Science'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /environmental-science
+      langcode: en
+  field_about:
+    -
+      value: '<p>Teaching and research on the climate, oceans, cities and how people live with them.</p>'
+      format: content_format
+  field_head:
+    -
+      entity: fa1a1fc2-6ae8-4801-b6ee-55969869a894

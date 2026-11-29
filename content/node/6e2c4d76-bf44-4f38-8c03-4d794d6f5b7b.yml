@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6e2c4d76-bf44-4f38-8c03-4d794d6f5b7b
+  bundle: programme
+  default_langcode: en
+  depends:
+    761c02e0-865d-4e1e-a65a-1e15fa0e6be9: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Climate Science (MSc)'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /climate-science-msc
+      langcode: en
+  body:
+    -
+      value: '<p>How the climate works, how it is changing, and how to measure and model it.</p>'
+      format: content_format
+      summary: ''
+  field_degree:
+    -
+      value: master
+  field_department:
+    -
+      entity: 761c02e0-865d-4e1e-a65a-1e15fa0e6be9
+  field_duration:
+    -
+      value: '2 years, full time'

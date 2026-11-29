@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4687cac8-2020-4a61-999d-e9d96d2a2c66
+  bundle: course
+  default_langcode: en
+  depends:
+    fa1a1fc2-6ae8-4801-b6ee-55969869a894: node
+    6e2c4d76-bf44-4f38-8c03-4d794d6f5b7b: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Climate Systems'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /climate-systems
+      langcode: en
+  body:
+    -
+      value: '<p>The atmosphere, the oceans and the ice, and how they work together.</p>'
+      format: content_format
+      summary: ''
+  field_course_code:
+    -
+      value: 'CL 510'
+  field_credits:
+    -
+      value: 6
+  field_lecturers:
+    -
+      entity: fa1a1fc2-6ae8-4801-b6ee-55969869a894
+  field_programmes:
+    -
+      entity: 6e2c4d76-bf44-4f38-8c03-4d794d6f5b7b
+  field_semester:
+    -
+      value: autumn

@@ -1,0 +1,55 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 09e84ba5-dbe4-433e-8208-85f39e395467
+  bundle: course
+  default_langcode: en
+  depends:
+    ef02f18c-ddb7-478b-94d3-cca99a67c2ad: node
+    23597060-0b0d-4f33-a6de-01ced9f96e91: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Machine Learning'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /machine-learning
+      langcode: en
+  body:
+    -
+      value: '<p>Models that learn from data, how to train them, and how to tell if they work.</p>'
+      format: content_format
+      summary: ''
+  field_course_code:
+    -
+      value: 'DS 520'
+  field_credits:
+    -
+      value: 6
+  field_lecturers:
+    -
+      entity: ef02f18c-ddb7-478b-94d3-cca99a67c2ad
+  field_programmes:
+    -
+      entity: 23597060-0b0d-4f33-a6de-01ced9f96e91
+  field_semester:
+    -
+      value: spring

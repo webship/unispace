@@ -1,0 +1,12 @@
+_meta:
+  version: '1.0'
+  entity_type: bibcite_contributor
+  uuid: aaf8625f-9a63-4abc-a93d-0f0f04b9034a
+  default_langcode: en
+default:
+  first_name:
+    -
+      value: Elena
+  last_name:
+    -
+      value: Rossi

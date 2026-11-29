@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 23597060-0b0d-4f33-a6de-01ced9f96e91
+  bundle: programme
+  default_langcode: en
+  depends:
+    2d117d38-b04a-486a-8c98-09b2673d5449: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Data Science (MSc)'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /data-science-msc
+      langcode: en
+  body:
+    -
+      value: '<p>Statistics, machine learning and working with real data, ending with a research project.</p>'
+      format: content_format
+      summary: ''
+  field_degree:
+    -
+      value: master
+  field_department:
+    -
+      entity: 2d117d38-b04a-486a-8c98-09b2673d5449
+  field_duration:
+    -
+      value: '1 year, full time'

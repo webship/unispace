@@ -1,0 +1,231 @@
+name: 'University Space'
+description: 'A home on the web for a university: its departments, programmes, courses and researchers, its research projects and publications with their citations, and the University guide: an avatar that answers students, staff and visitors.'
+type: Site
+recipes:
+  - drupal_cms_site_template_base
+  # Webpage: the Webpage content type for the space's public and simple
+  # pages, built with Display Builder, and a contact form.
+  - modules/contrib/webpage/recipes/default
+# Every module whose configuration an action below changes is listed: recipe
+# validation does not count modules that come in as dependencies.
+install:
+  - block
+  - datetime
+  - link
+  - node
+  - options
+  - system
+  - taxonomy
+  - text
+  - user
+  - views
+  - bibcite
+  - bibcite_entity
+  - bibcite_bibtex
+  - bibcite_import
+  - bibcite_export
+  - avatar
+  - ai
+  - ai_assistant_api
+  - ai_chatbot
+  - ai_avatar
+  - avatar_space
+  # The voice of the guide: ElevenLabs, a text to speech provider of Drupal AI.
+  - key
+  - elevenlabs
+  # The dashboards, built with Display Builder.
+  - display_builder
+  - webdashboard
+  - toolbar
+config:
+  strict: false
+  # A recipe installs a module's simple configuration only: bibcite's
+  # reference types, citation styles and import formats are imported.
+  import:
+    # Optional config of modules a recipe installs is not created: the
+    # Display Builder profile the dashboards are built with.
+    display_builder:
+      - display_builder.profile.default
+    bibcite: '*'
+    bibcite_entity: '*'
+    bibcite_bibtex: '*'
+    bibcite_import: '*'
+    bibcite_export: '*'
+  actions:
+    # The administration theme, Gin, is the theme of the whole space.
+    system.theme:
+      simpleConfigUpdate:
+        default: gin
+    # The University Space logo and colors (Avatar Space), and the toolbar at
+    # the top: the left of the page is the guide's chat.
+    gin.settings:
+      brandSpace: university
+      simpleConfigUpdate:
+        classic_toolbar: horizontal
+    avatar_space.settings:
+      simpleConfigUpdate:
+        top_toolbar: true
+    system.site:
+      simpleConfigUpdate:
+        # The front page is the dashboard of the person who is logged in.
+        page.front: /admin/webdashboard
+        page.403: /user/login
+    # The university's content is published as it is saved: the site starts
+    # with Page alone in the editorial workflow.
+    workflows.workflow.basic_editorial:
+      setProperties:
+        type_settings.entity_types.node:
+          - page
+    # Drupal CMS's content editors have a dashboard too. Administrators see
+    # every dashboard, theirs first.
+    ?user.role.content_editor:
+      grantPermissions:
+        - 'can view university_content_editor webdashboard'
+    # Everyone logs in to use the space, its avatar and its AI: after
+    # logging in, people land on the dashboard of their role.
+    # The ElevenLabs key is the Key module's "elevenlabs" key, read from the
+    # ELEVENLABS_API_KEY environment variable: no key is kept in configuration.
+    elevenlabs.settings:
+      simpleConfigUpdate:
+        api_key: elevenlabs
+    webdashboard.settings:
+      simpleConfigUpdate:
+        redirect_after_login: true
+    user.role.anonymous:
+      setProperties:
+        permissions:
+          - 'use klaro'
+    user.role.university_staff:
+      createIfNotExists:
+        id: university_staff
+        label: 'University staff'
+      grantPermissions:
+        # Pages of the space, built with Display Builder (Webpage).
+        - 'create webpage content'
+        - 'edit any webpage content'
+        - 'delete any webpage content'
+        # Its dashboard, where its people land after they log in.
+        - 'can view university_university_staff webdashboard'
+        - 'access content'
+        - 'access toolbar'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+        - 'view bibcite_reference'
+        - 'view bibcite_contributor'
+        - 'view bibcite_keyword'
+        - 'access content overview'
+        - 'manage avatar memories'
+        - 'create department content'
+        - 'edit any department content'
+        - 'delete any department content'
+        - 'create programme content'
+        - 'edit any programme content'
+        - 'delete any programme content'
+        - 'create course content'
+        - 'edit any course content'
+        - 'delete any course content'
+        - 'create researcher content'
+        - 'edit any researcher content'
+        - 'delete any researcher content'
+        - 'create research_project content'
+        - 'edit any research_project content'
+        - 'delete any research_project content'
+        - 'create bibcite_reference'
+        - 'bibcite import'
+        - 'create bibcite_contributor'
+        - 'edit bibcite_contributor'
+        - 'create bibcite_keyword'
+        - 'edit bibcite_keyword'
+        - 'create journal_article bibcite_reference'
+        - 'edit any journal_article bibcite_reference'
+        - 'delete any journal_article bibcite_reference'
+        - 'create conference_paper bibcite_reference'
+        - 'edit any conference_paper bibcite_reference'
+        - 'delete any conference_paper bibcite_reference'
+        - 'create book bibcite_reference'
+        - 'edit any book bibcite_reference'
+        - 'delete any book bibcite_reference'
+        - 'create book_chapter bibcite_reference'
+        - 'edit any book_chapter bibcite_reference'
+        - 'delete any book_chapter bibcite_reference'
+        - 'create thesis bibcite_reference'
+        - 'edit any thesis bibcite_reference'
+        - 'delete any thesis bibcite_reference'
+        - 'create report bibcite_reference'
+        - 'edit any report bibcite_reference'
+        - 'delete any report bibcite_reference'
+        - 'create presentation bibcite_reference'
+        - 'edit any presentation bibcite_reference'
+        - 'delete any presentation bibcite_reference'
+        - 'create software bibcite_reference'
+        - 'edit any software bibcite_reference'
+        - 'delete any software bibcite_reference'
+        - 'create miscellaneous bibcite_reference'
+        - 'edit any miscellaneous bibcite_reference'
+        - 'delete any miscellaneous bibcite_reference'
+    user.role.faculty:
+      createIfNotExists:
+        id: faculty
+        label: Faculty
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view university_faculty webdashboard'
+        - 'access content'
+        - 'access toolbar'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+        - 'view bibcite_reference'
+        - 'view bibcite_contributor'
+        - 'view bibcite_keyword'
+        - 'access content overview'
+        - 'create research_project content'
+        - 'edit own research_project content'
+        - 'delete own research_project content'
+        - 'edit any course content'
+        - 'create bibcite_reference'
+        - 'bibcite import'
+        - 'create bibcite_contributor'
+        - 'create bibcite_keyword'
+        - 'create journal_article bibcite_reference'
+        - 'edit own journal_article bibcite_reference'
+        - 'delete own journal_article bibcite_reference'
+        - 'create conference_paper bibcite_reference'
+        - 'edit own conference_paper bibcite_reference'
+        - 'delete own conference_paper bibcite_reference'
+        - 'create book bibcite_reference'
+        - 'edit own book bibcite_reference'
+        - 'delete own book bibcite_reference'
+        - 'create book_chapter bibcite_reference'
+        - 'edit own book_chapter bibcite_reference'
+        - 'delete own book_chapter bibcite_reference'
+        - 'create thesis bibcite_reference'
+        - 'edit own thesis bibcite_reference'
+        - 'delete own thesis bibcite_reference'
+        - 'create report bibcite_reference'
+        - 'edit own report bibcite_reference'
+        - 'delete own report bibcite_reference'
+        - 'create presentation bibcite_reference'
+        - 'edit own presentation bibcite_reference'
+        - 'delete own presentation bibcite_reference'
+        - 'create software bibcite_reference'
+        - 'edit own software bibcite_reference'
+        - 'delete own software bibcite_reference'
+        - 'create miscellaneous bibcite_reference'
+        - 'edit own miscellaneous bibcite_reference'
+        - 'delete own miscellaneous bibcite_reference'
+    user.role.student:
+      createIfNotExists:
+        id: student
+        label: Student
+      grantPermissions:
+        # Its dashboard, where its people land after they log in.
+        - 'can view university_student webdashboard'
+        - 'access content'
+        - 'talk to avatars'
+        - 'use avatar cameras'
+        - 'access deepchat api'
+        - 'view bibcite_reference'
+        - 'view bibcite_contributor'
+        - 'view bibcite_keyword'

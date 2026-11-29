@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8489b397-7e6d-44fb-a2fd-6c3df32fe5ff
+  bundle: programme
+  default_langcode: en
+  depends:
+    f5e21fdf-2b33-4507-b317-e0041b3217e3: node
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Education (BA)'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /education-ba
+      langcode: en
+  body:
+    -
+      value: '<p>How people learn and how to teach, with time in schools every year.</p>'
+      format: content_format
+      summary: ''
+  field_degree:
+    -
+      value: bachelor
+  field_department:
+    -
+      entity: f5e21fdf-2b33-4507-b317-e0041b3217e3
+  field_duration:
+    -
+      value: '3 years, full time'

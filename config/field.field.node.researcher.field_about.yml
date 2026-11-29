@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_about
+    - node.type.researcher
+  module:
+    - text
+id: node.researcher.field_about
+field_name: field_about
+entity_type: node
+bundle: researcher
+label: 'Research interests'
+description: 'What they research and teach. Professor Sage reads it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

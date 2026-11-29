@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_academic_title
+    - node.type.researcher
+  module:
+    - options
+id: node.researcher.field_academic_title
+field_name: field_academic_title
+entity_type: node
+bundle: researcher
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

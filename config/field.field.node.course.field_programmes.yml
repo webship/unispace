@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_programmes
+    - node.type.course
+    - node.type.programme
+id: node.course.field_programmes
+field_name: field_programmes
+entity_type: node
+bundle: course
+label: Programmes
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      programme: programme
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

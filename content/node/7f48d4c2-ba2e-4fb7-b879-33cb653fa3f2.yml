@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7f48d4c2-ba2e-4fb7-b879-33cb653fa3f2
+  bundle: research_project
+  default_langcode: en
+  depends:
+    761c02e0-865d-4e1e-a65a-1e15fa0e6be9: node
+    fa1a1fc2-6ae8-4801-b6ee-55969869a894: node
+    7ade03f1-f504-4fa3-923e-b4153e9a28ae: node
+    052d04d2-2e2c-4073-8aba-38df0d4b9b65: taxonomy_term
+    66658208-85d4-4cc7-9ec7-308f72e9d06e: taxonomy_term
+default:
+  revision_uid:
+    -
+      target_id: 0
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 0
+  title:
+    -
+      value: 'Coastal flood risk maps'
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      alias: /coastal-flood-risk-maps
+      langcode: en
+  body:
+    -
+      value: '<p>Open maps of where coasts may flood in the next fifty years, made with cities that need them.</p>'
+      format: content_format
+      summary: ''
+  field_department:
+    -
+      entity: 761c02e0-865d-4e1e-a65a-1e15fa0e6be9
+  field_end_date:
+    -
+      value: '2028-12-31'
+  field_funding:
+    -
+      value: 'Research council grant'
+  field_researchers:
+    -
+      entity: fa1a1fc2-6ae8-4801-b6ee-55969869a894
+    -
+      entity: 7ade03f1-f504-4fa3-923e-b4153e9a28ae
+  field_start_date:
+    -
+      value: '2026-01-01'
+  field_research_areas:
+    -
+      entity: 052d04d2-2e2c-4073-8aba-38df0d4b9b65
+    -
+      entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e

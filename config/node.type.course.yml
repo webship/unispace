@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Course
+type: course
+description: 'A course of a programme, with its code, credits and lecturers.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false
