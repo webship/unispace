@@ -57,7 +57,7 @@ page (on a phone, in the page).
 
 ## Professor Sage, the University guide
 
-Professor Sage, a kindly, round old professor in a big graduation cap from Avatar Space, is the face, voice and eyes of the Drupal AI chatbot (DeepChat
+Professor Sage, with the look of The Explainer of the Avatar module (a round, wise professor with wild white hair, a white moustache and a big graduation cap), is the face, voice and eyes of the Drupal AI chatbot (DeepChat
 with the Avatar chat processor of [AI Avatar](https://www.drupal.org/project/ai_avatar)).
 Its mind is the site's default Drupal AI chat model: choose a provider and a
 model in *Configuration » AI » AI Settings* (or pick one on the avatar's page
