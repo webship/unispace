@@ -1,6 +1,6 @@
-Feature: The Professor Sage of University Space
+Feature: The Professor Lulu of University Space
   As one of the people of the space
-  I want to ask the Professor Sage things in the chat beside the page
+  I want to ask Professor Lulu things in the chat beside the page
   So that I get help without leaving what I am doing
 
   The test recipe answers with the Echo test model of Drupal AI.

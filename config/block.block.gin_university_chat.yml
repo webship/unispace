@@ -34,16 +34,16 @@ provider: null
 plugin: ai_deepchat_block
 settings:
   id: ai_deepchat_block
-  label: 'Professor Sage'
+  label: 'Professor Lulu'
   label_display: '0'
   provider: ai_chatbot
-  bot_name: 'Professor Sage'
+  bot_name: 'Professor Lulu'
   bot_image: ''
   use_username: 0
   default_username: ''
   use_avatar: 0
   default_avatar: ''
-  first_message: 'Good day! I am Professor Sage, the University guide. How may I help you?'
+  first_message: 'Good day! I am Professor Lulu, the University guide. How may I help you?'
   loading_message: ''
   agent_delegation_message: ''
   stream: 0

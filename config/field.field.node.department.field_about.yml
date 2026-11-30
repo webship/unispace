@@ -11,7 +11,7 @@ field_name: field_about
 entity_type: node
 bundle: department
 label: About
-description: 'What the department teaches and researches. Professor Sage reads it.'
+description: 'What the department teaches and researches. Professor Lulu reads it.'
 required: false
 translatable: true
 default_value: {  }
