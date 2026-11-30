@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: bef2b1d4-e050-5b9b-903b-c6d4fce5968d
+  default_langcode: en
+default:
+  name:
+    - value: sara.lindqvist
+  mail:
+    - value: sara.lindqvist@example.com
+  init:
+    - value: sara.lindqvist@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

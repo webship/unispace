@@ -71,6 +71,24 @@ at *Structure » Avatars*). It answers formally and accurately, cites publicatio
 - It keeps short notes about the people it knows; they wait for review at
   *Content » Avatar memories* before it uses them, and they expire.
 
+## Demo content
+
+The template comes with a small university to try it with: six departments
+(Computer Science, Environmental Science, Education, the Business School,
+Medicine and Health, Engineering), ten programmes from bachelor to doctorate,
+twelve courses with their codes, credits, semesters and lecturers, research
+projects, and the faculty: professors, associate and assistant professors,
+lecturers and a postdoc.
+
+Test users, with no password: log in as one with `drush uli NAME`, or set a
+password first. Delete them, or block them, before the university goes live.
+
+- Faculty: `elena.rossi`, `samir.haddad`, `grace.okafor`, `noor.aziz`,
+  `paul.meyer`, `sara.lindqvist`, `omar.farouk`, `hana.ito`, `liam.walsh`, …
+- Students: `maya.haddad`, `jonas.berg`, `amira.saleh`, `kofi.mensah`,
+  `elif.demir`, `lucas.silva`
+- University staff: `rana.odeh`, `peter.novak`
+
 ## AI providers
 
 The guide's chat needs one chat provider of Drupal AI. The template brings

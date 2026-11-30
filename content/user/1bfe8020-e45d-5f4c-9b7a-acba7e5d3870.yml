@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 1bfe8020-e45d-5f4c-9b7a-acba7e5d3870
+  default_langcode: en
+default:
+  name:
+    - value: liam.walsh
+  mail:
+    - value: liam.walsh@example.com
+  init:
+    - value: liam.walsh@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 001c3277-f0a6-5d0e-9937-7f39a6512784
+  default_langcode: en
+default:
+  name:
+    - value: elif.demir
+  mail:
+    - value: elif.demir@example.com
+  init:
+    - value: elif.demir@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

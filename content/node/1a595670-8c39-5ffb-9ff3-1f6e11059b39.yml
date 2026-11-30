@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1a595670-8c39-5ffb-9ff3-1f6e11059b39
+  bundle: programme
+  default_langcode: en
+  depends:
+    d868695a-23f0-5b1c-a2ed-b8e26bc48d5a: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Nursing (BSc)
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>The Nursing (BSc) programme of Medicine and Health.</p>
+      format: content_format
+  field_degree:
+    - value: bachelor
+  field_department:
+    - entity: d868695a-23f0-5b1c-a2ed-b8e26bc48d5a
+  field_duration:
+    - value: 3 years

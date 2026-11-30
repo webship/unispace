@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 496bf312-5871-5c59-84be-cce4fbaf2c2e
+  default_langcode: en
+default:
+  name:
+    - value: paul.meyer
+  mail:
+    - value: paul.meyer@example.com
+  init:
+    - value: paul.meyer@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

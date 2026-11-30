@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8f2202cb-4ad3-529f-b042-76a5adc7b5fe
+  bundle: department
+  default_langcode: en
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Business School
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_about:
+    - value: <p>Management, finance and entrepreneurship.</p>
+      format: content_format

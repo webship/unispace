@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0d98e95c-e097-53c9-b2ef-2d595ad66286
+  default_langcode: en
+default:
+  name:
+    - value: grace.okafor
+  mail:
+    - value: grace.okafor@example.com
+  init:
+    - value: grace.okafor@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

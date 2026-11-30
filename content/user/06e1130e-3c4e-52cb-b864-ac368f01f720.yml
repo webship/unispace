@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 06e1130e-3c4e-52cb-b864-ac368f01f720
+  default_langcode: en
+default:
+  name:
+    - value: mei.chen
+  mail:
+    - value: mei.chen@example.com
+  init:
+    - value: mei.chen@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

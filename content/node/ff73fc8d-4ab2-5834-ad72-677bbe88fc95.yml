@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ff73fc8d-4ab2-5834-ad72-677bbe88fc95
+  bundle: researcher
+  default_langcode: en
+  depends:
+    d868695a-23f0-5b1c-a2ed-b8e26bc48d5a: node
+    1bfe8020-e45d-5f4c-9b7a-acba7e5d3870: user
+    1cc6e620-7c37-405c-ba01-9f70d1810174: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dr Liam Walsh
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_academic_title:
+    - value: postdoc
+  field_department:
+    - entity: d868695a-23f0-5b1c-a2ed-b8e26bc48d5a
+  field_research_areas:
+    - entity: 1cc6e620-7c37-405c-ba01-9f70d1810174
+  field_account:
+    - entity: 1bfe8020-e45d-5f4c-9b7a-acba7e5d3870
+  field_about:
+    - value: <p>Postdoc in Medicine and Health.</p>
+      format: content_format

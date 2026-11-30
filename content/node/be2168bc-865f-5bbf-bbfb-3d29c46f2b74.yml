@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: be2168bc-865f-5bbf-bbfb-3d29c46f2b74
+  bundle: researcher
+  default_langcode: en
+  depends:
+    f5e21fdf-2b33-4507-b317-e0041b3217e3: node
+    3a449917-e7d1-5e8b-a9ec-fd93f66e7711: user
+    8e0d12d4-0f3c-4fc0-9d21-988061594e46: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dr Hana Ito
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_academic_title:
+    - value: lecturer
+  field_department:
+    - entity: f5e21fdf-2b33-4507-b317-e0041b3217e3
+  field_research_areas:
+    - entity: 8e0d12d4-0f3c-4fc0-9d21-988061594e46
+  field_account:
+    - entity: 3a449917-e7d1-5e8b-a9ec-fd93f66e7711
+  field_about:
+    - value: <p>Lecturer in Education.</p>
+      format: content_format

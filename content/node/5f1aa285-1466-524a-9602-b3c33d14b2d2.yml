@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5f1aa285-1466-524a-9602-b3c33d14b2d2
+  bundle: course
+  default_langcode: en
+  depends:
+    151eb6ba-c36a-5d22-b680-2ed5c241a965: node
+    1a595670-8c39-5ffb-9ff3-1f6e11059b39: node
+    749287a7-2199-5322-98f7-d68b6c5a35d9: node
+    ff73fc8d-4ab2-5834-ad72-677bbe88fc95: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Human Anatomy
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Human Anatomy (MED110), 10 credits.</p>
+      format: content_format
+  field_course_code:
+    - value: MED110
+  field_credits:
+    - value: 10
+  field_semester:
+    - value: year
+  field_programmes:
+    - entity: 151eb6ba-c36a-5d22-b680-2ed5c241a965
+    - entity: 1a595670-8c39-5ffb-9ff3-1f6e11059b39
+  field_lecturers:
+    - entity: 749287a7-2199-5322-98f7-d68b6c5a35d9
+    - entity: ff73fc8d-4ab2-5834-ad72-677bbe88fc95

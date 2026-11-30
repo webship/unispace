@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 3a527a38-272e-566b-b486-8b952c1d2b91
+  default_langcode: en
+default:
+  name:
+    - value: amira.saleh
+  mail:
+    - value: amira.saleh@example.com
+  init:
+    - value: amira.saleh@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

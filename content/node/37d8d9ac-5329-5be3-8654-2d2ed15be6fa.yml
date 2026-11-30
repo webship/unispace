@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 37d8d9ac-5329-5be3-8654-2d2ed15be6fa
+  bundle: researcher
+  default_langcode: en
+  depends:
+    8f2202cb-4ad3-529f-b042-76a5adc7b5fe: node
+    5d34bda7-1d90-5c65-8532-4690e9da48da: user
+    66658208-85d4-4cc7-9ec7-308f72e9d06e: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Prof Samir Haddad
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_academic_title:
+    - value: professor
+  field_department:
+    - entity: 8f2202cb-4ad3-529f-b042-76a5adc7b5fe
+  field_research_areas:
+    - entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+  field_account:
+    - entity: 5d34bda7-1d90-5c65-8532-4690e9da48da
+  field_about:
+    - value: <p>Professor in Business School.</p>
+      format: content_format

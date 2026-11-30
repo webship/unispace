@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 992effbd-3fa4-54ed-9808-c836f61950c4
+  bundle: researcher
+  default_langcode: en
+  depends:
+    761c02e0-865d-4e1e-a65a-1e15fa0e6be9: node
+    bef2b1d4-e050-5b9b-903b-c6d4fce5968d: user
+    052d04d2-2e2c-4073-8aba-38df0d4b9b65: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dr Sara Lindqvist
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_academic_title:
+    - value: assistant_professor
+  field_department:
+    - entity: 761c02e0-865d-4e1e-a65a-1e15fa0e6be9
+  field_research_areas:
+    - entity: 052d04d2-2e2c-4073-8aba-38df0d4b9b65
+  field_account:
+    - entity: bef2b1d4-e050-5b9b-903b-c6d4fce5968d
+  field_about:
+    - value: <p>Assistant professor in Environmental Science.</p>
+      format: content_format

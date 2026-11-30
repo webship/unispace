@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 878d87d4-b014-558c-adbb-c032855ab1e7
+  bundle: researcher
+  default_langcode: en
+  depends:
+    352ef4f5-a58a-5df6-9094-1fe5dae135d6: node
+    e7183d89-e99a-5005-8f86-d7383692bf28: user
+    0c460fa3-00fa-46c7-9b98-663c28fd24a7: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dr Noor Aziz
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_academic_title:
+    - value: associate_professor
+  field_department:
+    - entity: 352ef4f5-a58a-5df6-9094-1fe5dae135d6
+  field_research_areas:
+    - entity: 0c460fa3-00fa-46c7-9b98-663c28fd24a7
+  field_account:
+    - entity: e7183d89-e99a-5005-8f86-d7383692bf28
+  field_about:
+    - value: <p>Associate professor in Engineering.</p>
+      format: content_format

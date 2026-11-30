@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e7183d89-e99a-5005-8f86-d7383692bf28
+  default_langcode: en
+default:
+  name:
+    - value: noor.aziz
+  mail:
+    - value: noor.aziz@example.com
+  init:
+    - value: noor.aziz@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

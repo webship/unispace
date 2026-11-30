@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: cdd6d845-bfb6-5977-8aa2-91fd7584fc4e
+  default_langcode: en
+default:
+  name:
+    - value: peter.novak
+  mail:
+    - value: peter.novak@example.com
+  init:
+    - value: peter.novak@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: university_staff

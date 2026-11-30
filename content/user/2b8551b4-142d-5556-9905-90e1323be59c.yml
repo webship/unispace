@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 2b8551b4-142d-5556-9905-90e1323be59c
+  default_langcode: en
+default:
+  name:
+    - value: kofi.mensah
+  mail:
+    - value: kofi.mensah@example.com
+  init:
+    - value: kofi.mensah@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

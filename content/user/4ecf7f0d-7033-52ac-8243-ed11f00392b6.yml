@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 4ecf7f0d-7033-52ac-8243-ed11f00392b6
+  default_langcode: en
+default:
+  name:
+    - value: james.carter
+  mail:
+    - value: james.carter@example.com
+  init:
+    - value: james.carter@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

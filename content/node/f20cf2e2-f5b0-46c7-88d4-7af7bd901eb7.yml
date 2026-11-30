@@ -8,44 +8,34 @@ _meta:
     2d117d38-b04a-486a-8c98-09b2673d5449: node
     0c460fa3-00fa-46c7-9b98-663c28fd24a7: taxonomy_term
     66658208-85d4-4cc7-9ec7-308f72e9d06e: taxonomy_term
+    0aabcee7-d776-5c35-a149-be9749095246: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Dr Lukas Weber'
+    - value: Dr Lukas Weber
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /dr-lukas-weber
+    - alias: /dr-lukas-weber
       langcode: en
   field_about:
-    -
-      value: '<p>Teaches programming and builds efficient computer systems.</p>'
+    - value: <p>Teaches programming and builds efficient computer systems.</p>
       format: content_format
   field_academic_title:
-    -
-      value: lecturer
+    - value: lecturer
   field_department:
-    -
-      entity: 2d117d38-b04a-486a-8c98-09b2673d5449
+    - entity: 2d117d38-b04a-486a-8c98-09b2673d5449
   field_research_areas:
-    -
-      entity: 0c460fa3-00fa-46c7-9b98-663c28fd24a7
-    -
-      entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+    - entity: 0c460fa3-00fa-46c7-9b98-663c28fd24a7
+    - entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+  field_account:
+    - entity: 0aabcee7-d776-5c35-a149-be9749095246

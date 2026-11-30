@@ -1,0 +1,36 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 749287a7-2199-5322-98f7-d68b6c5a35d9
+  bundle: researcher
+  default_langcode: en
+  depends:
+    d868695a-23f0-5b1c-a2ed-b8e26bc48d5a: node
+    0d98e95c-e097-53c9-b2ef-2d595ad66286: user
+    1cc6e620-7c37-405c-ba01-9f70d1810174: taxonomy_term
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Prof Grace Okafor
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_academic_title:
+    - value: professor
+  field_department:
+    - entity: d868695a-23f0-5b1c-a2ed-b8e26bc48d5a
+  field_research_areas:
+    - entity: 1cc6e620-7c37-405c-ba01-9f70d1810174
+  field_account:
+    - entity: 0d98e95c-e097-53c9-b2ef-2d595ad66286
+  field_about:
+    - value: <p>Professor in Medicine and Health.</p>
+      format: content_format

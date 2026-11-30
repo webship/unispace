@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bf0d8877-a27c-5bf9-b85a-8992a901a0bf
+  bundle: programme
+  default_langcode: en
+  depends:
+    352ef4f5-a58a-5df6-9094-1fe5dae135d6: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Mechanical Engineering (BEng)
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>The Mechanical Engineering (BEng) programme of Engineering.</p>
+      format: content_format
+  field_degree:
+    - value: bachelor
+  field_department:
+    - entity: 352ef4f5-a58a-5df6-9094-1fe5dae135d6
+  field_duration:
+    - value: 4 years

@@ -8,44 +8,34 @@ _meta:
     f5e21fdf-2b33-4507-b317-e0041b3217e3: node
     8e0d12d4-0f3c-4fc0-9d21-988061594e46: taxonomy_term
     66658208-85d4-4cc7-9ec7-308f72e9d06e: taxonomy_term
+    06e1130e-3c4e-52cb-b864-ac368f01f720: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Dr Mei Chen'
+    - value: Dr Mei Chen
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /dr-mei-chen
+    - alias: /dr-mei-chen
       langcode: en
   field_about:
-    -
-      value: '<p>Researches how students learn online, and what helps first-year students succeed.</p>'
+    - value: <p>Researches how students learn online, and what helps first-year students succeed.</p>
       format: content_format
   field_academic_title:
-    -
-      value: assistant_professor
+    - value: assistant_professor
   field_department:
-    -
-      entity: f5e21fdf-2b33-4507-b317-e0041b3217e3
+    - entity: f5e21fdf-2b33-4507-b317-e0041b3217e3
   field_research_areas:
-    -
-      entity: 8e0d12d4-0f3c-4fc0-9d21-988061594e46
-    -
-      entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+    - entity: 8e0d12d4-0f3c-4fc0-9d21-988061594e46
+    - entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+  field_account:
+    - entity: 06e1130e-3c4e-52cb-b864-ac368f01f720

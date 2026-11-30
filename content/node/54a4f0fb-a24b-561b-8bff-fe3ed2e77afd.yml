@@ -1,0 +1,37 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 54a4f0fb-a24b-561b-8bff-fe3ed2e77afd
+  bundle: course
+  default_langcode: en
+  depends:
+    1a595670-8c39-5ffb-9ff3-1f6e11059b39: node
+    749287a7-2199-5322-98f7-d68b6c5a35d9: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Foundations of Nursing Care
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Foundations of Nursing Care (NUR120), 6 credits.</p>
+      format: content_format
+  field_course_code:
+    - value: NUR120
+  field_credits:
+    - value: 6
+  field_semester:
+    - value: autumn
+  field_programmes:
+    - entity: 1a595670-8c39-5ffb-9ff3-1f6e11059b39
+  field_lecturers:
+    - entity: 749287a7-2199-5322-98f7-d68b6c5a35d9

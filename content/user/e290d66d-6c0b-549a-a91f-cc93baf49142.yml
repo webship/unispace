@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: e290d66d-6c0b-549a-a91f-cc93baf49142
+  default_langcode: en
+default:
+  name:
+    - value: lucas.silva
+  mail:
+    - value: lucas.silva@example.com
+  init:
+    - value: lucas.silva@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

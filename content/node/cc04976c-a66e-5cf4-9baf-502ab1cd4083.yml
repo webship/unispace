@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cc04976c-a66e-5cf4-9baf-502ab1cd4083
+  bundle: programme
+  default_langcode: en
+  depends:
+    2d117d38-b04a-486a-8c98-09b2673d5449: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Artificial Intelligence (MSc)
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>The Artificial Intelligence (MSc) programme of Computer Science.</p>
+      format: content_format
+  field_degree:
+    - value: master
+  field_department:
+    - entity: 2d117d38-b04a-486a-8c98-09b2673d5449
+  field_duration:
+    - value: 1 year

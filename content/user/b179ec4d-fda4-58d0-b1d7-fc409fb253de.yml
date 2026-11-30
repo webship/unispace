@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: b179ec4d-fda4-58d0-b1d7-fc409fb253de
+  default_langcode: en
+default:
+  name:
+    - value: maya.haddad
+  mail:
+    - value: maya.haddad@example.com
+  init:
+    - value: maya.haddad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student

@@ -1,0 +1,34 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fa847aa3-cd5d-5800-95c9-e2a21269d27a
+  bundle: researcher
+  default_langcode: en
+  depends:
+    8f2202cb-4ad3-529f-b042-76a5adc7b5fe: node
+    5cf9c4c3-46ff-51a5-abd0-dbb96ecc6d1f: user
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Dr Omar Farouk
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  field_academic_title:
+    - value: lecturer
+  field_department:
+    - entity: 8f2202cb-4ad3-529f-b042-76a5adc7b5fe
+  field_research_areas: []
+  field_account:
+    - entity: 5cf9c4c3-46ff-51a5-abd0-dbb96ecc6d1f
+  field_about:
+    - value: <p>Lecturer in Business School.</p>
+      format: content_format

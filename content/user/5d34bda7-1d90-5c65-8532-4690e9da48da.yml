@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 5d34bda7-1d90-5c65-8532-4690e9da48da
+  default_langcode: en
+default:
+  name:
+    - value: samir.haddad
+  mail:
+    - value: samir.haddad@example.com
+  init:
+    - value: samir.haddad@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

@@ -1,0 +1,37 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7ba9d640-7239-59ec-b33a-a4710b554af6
+  bundle: course
+  default_langcode: en
+  depends:
+    6e2c4d76-bf44-4f38-8c03-4d794d6f5b7b: node
+    992effbd-3fa4-54ed-9808-c836f61950c4: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Climate Data Lab
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Climate Data Lab (ENV330), 6 credits.</p>
+      format: content_format
+  field_course_code:
+    - value: ENV330
+  field_credits:
+    - value: 6
+  field_semester:
+    - value: spring
+  field_programmes:
+    - entity: 6e2c4d76-bf44-4f38-8c03-4d794d6f5b7b
+  field_lecturers:
+    - entity: 992effbd-3fa4-54ed-9808-c836f61950c4

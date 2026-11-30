@@ -1,0 +1,37 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d30bcf42-78da-5b47-a9aa-c86e3047e0c7
+  bundle: course
+  default_langcode: en
+  depends:
+    bf0d8877-a27c-5bf9-b85a-8992a901a0bf: node
+    878d87d4-b014-558c-adbb-c032855ab1e7: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Thermodynamics
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Thermodynamics (ENG201), 6 credits.</p>
+      format: content_format
+  field_course_code:
+    - value: ENG201
+  field_credits:
+    - value: 6
+  field_semester:
+    - value: spring
+  field_programmes:
+    - entity: bf0d8877-a27c-5bf9-b85a-8992a901a0bf
+  field_lecturers:
+    - entity: 878d87d4-b014-558c-adbb-c032855ab1e7

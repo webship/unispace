@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 2885aa36-bff4-523d-9c9f-90529ea5d2b8
+  default_langcode: en
+default:
+  name:
+    - value: ana.garcia
+  mail:
+    - value: ana.garcia@example.com
+  init:
+    - value: ana.garcia@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

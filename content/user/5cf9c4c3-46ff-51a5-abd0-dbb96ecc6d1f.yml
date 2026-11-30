@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 5cf9c4c3-46ff-51a5-abd0-dbb96ecc6d1f
+  default_langcode: en
+default:
+  name:
+    - value: omar.farouk
+  mail:
+    - value: omar.farouk@example.com
+  init:
+    - value: omar.farouk@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

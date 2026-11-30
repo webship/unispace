@@ -7,42 +7,33 @@ _meta:
   depends:
     2d117d38-b04a-486a-8c98-09b2673d5449: node
     66658208-85d4-4cc7-9ec7-308f72e9d06e: taxonomy_term
+    4ecf7f0d-7033-52ac-8243-ed11f00392b6: user
 default:
   revision_uid:
-    -
-      target_id: 0
+    - target_id: 0
   status:
-    -
-      value: true
+    - value: true
   uid:
-    -
-      target_id: 0
+    - target_id: 0
   title:
-    -
-      value: 'Dr James Carter'
+    - value: Dr James Carter
   promote:
-    -
-      value: false
+    - value: false
   sticky:
-    -
-      value: false
+    - value: false
   revision_translation_affected:
-    -
-      value: true
+    - value: true
   path:
-    -
-      alias: /dr-james-carter
+    - alias: /dr-james-carter
       langcode: en
   field_about:
-    -
-      value: '<p>Works on machine learning that uses less energy, and on learning analytics.</p>'
+    - value: <p>Works on machine learning that uses less energy, and on learning analytics.</p>
       format: content_format
   field_academic_title:
-    -
-      value: associate_professor
+    - value: associate_professor
   field_department:
-    -
-      entity: 2d117d38-b04a-486a-8c98-09b2673d5449
+    - entity: 2d117d38-b04a-486a-8c98-09b2673d5449
   field_research_areas:
-    -
-      entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+    - entity: 66658208-85d4-4cc7-9ec7-308f72e9d06e
+  field_account:
+    - entity: 4ecf7f0d-7033-52ac-8243-ed11f00392b6

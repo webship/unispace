@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0aabcee7-d776-5c35-a149-be9749095246
+  default_langcode: en
+default:
+  name:
+    - value: lukas.weber
+  mail:
+    - value: lukas.weber@example.com
+  init:
+    - value: lukas.weber@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

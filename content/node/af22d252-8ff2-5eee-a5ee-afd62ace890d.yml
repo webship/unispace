@@ -1,0 +1,39 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: af22d252-8ff2-5eee-a5ee-afd62ace890d
+  bundle: course
+  default_langcode: en
+  depends:
+    cc04976c-a66e-5cf4-9baf-502ab1cd4083: node
+    23597060-0b0d-4f33-a6de-01ced9f96e91: node
+    39ff627e-c508-5f68-9737-64a33f132f5a: node
+default:
+  revision_uid:
+    - target_id: 0
+  status:
+    - value: true
+  uid:
+    - target_id: 0
+  title:
+    - value: Deep Learning
+  promote:
+    - value: false
+  sticky:
+    - value: false
+  revision_translation_affected:
+    - value: true
+  body:
+    - value: <p>Deep Learning (AI520), 7 credits.</p>
+      format: content_format
+  field_course_code:
+    - value: AI520
+  field_credits:
+    - value: 7
+  field_semester:
+    - value: autumn
+  field_programmes:
+    - entity: cc04976c-a66e-5cf4-9baf-502ab1cd4083
+    - entity: 23597060-0b0d-4f33-a6de-01ced9f96e91
+  field_lecturers:
+    - entity: 39ff627e-c508-5f68-9737-64a33f132f5a

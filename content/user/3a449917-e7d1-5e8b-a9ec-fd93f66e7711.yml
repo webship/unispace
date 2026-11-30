@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 3a449917-e7d1-5e8b-a9ec-fd93f66e7711
+  default_langcode: en
+default:
+  name:
+    - value: hana.ito
+  mail:
+    - value: hana.ito@example.com
+  init:
+    - value: hana.ito@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: faculty

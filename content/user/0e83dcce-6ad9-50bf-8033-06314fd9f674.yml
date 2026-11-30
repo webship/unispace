@@ -1,0 +1,18 @@
+_meta:
+  version: '1.0'
+  entity_type: user
+  uuid: 0e83dcce-6ad9-50bf-8033-06314fd9f674
+  default_langcode: en
+default:
+  name:
+    - value: jonas.berg
+  mail:
+    - value: jonas.berg@example.com
+  init:
+    - value: jonas.berg@example.com
+  status:
+    - value: true
+  timezone:
+    - value: UTC
+  roles:
+    - target_id: student
