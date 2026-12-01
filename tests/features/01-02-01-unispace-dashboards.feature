@@ -1,6 +1,6 @@
 Feature: A dashboard for each role of University Space
   As one of the people of the space
-  I want to land on the dashboard of my role, with Professor Lulu beside it
+  I want to land on the dashboard of my role, with Professor Drop beside it
   So that what I need is the first thing I see
 
   Scenario Outline: The front page is the dashboard of the role
@@ -9,7 +9,7 @@ Feature: A dashboard for each role of University Space
      Then I should see "<dashboard>"
       And I should see "<item>"
       And I should see "Edit profile"
-      And the chat panel should be titled "Professor Lulu"
+      And the chat panel should be titled "Professor Drop"
 
     Examples:
       | role             | dashboard        | item                 |

@@ -11,7 +11,7 @@ field_name: field_about
 entity_type: node
 bundle: researcher
 label: 'Research interests'
-description: 'What they research and teach. Professor Lulu reads it.'
+description: 'What they research and teach. Professor Drop reads it.'
 required: false
 translatable: true
 default_value: {  }

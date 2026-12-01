@@ -11,7 +11,7 @@ field_name: body
 entity_type: node
 bundle: programme
 label: Overview
-description: 'What students learn and where it leads. Professor Lulu reads it.'
+description: 'What students learn and where it leads. Professor Drop reads it.'
 required: false
 translatable: true
 default_value: {  }

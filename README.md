@@ -1,6 +1,6 @@
 # University Space
 
-A home on the web for a university: its departments, programmes, courses and researchers, its research projects and publications with their citations, and Professor Lulu, the University guide: an avatar that answers students, staff and visitors.
+A home on the web for a university: its departments, programmes, courses and researchers, its research projects and publications with their citations, and Professor Drop, the University guide: an avatar that answers students, staff and visitors.
 
 A Drupal CMS site template of the Avatar Space family: Family, School,
 University, Company, Organization, Club, Clinic, Dev and Test Space.
@@ -13,13 +13,13 @@ University, Company, Organization, Club, Clinic, Dev and Test Space.
 - **Pages** (the Webpage content type) for anything else the space wants to say, built with Display Builder, and a contact form.
 - Tabs: **Dashboard** (the front page), **Programmes**, **Courses**, **Departments**, **Researchers**, **Research**, **Publications**.
 - **Example content** to start from: three departments, four programmes, four courses, five researchers, three research projects and four publications. Edit them, or delete them and add your own.
-- Professor Lulu's chat, docked on the left: things to ask first ("Which programmes can I study here?"), the research areas as topics, quick replies, and a menu to start a new chat or show the panel wide, floating or hidden. They are the chat block's *Conversation* settings.
+- Professor Drop's chat, docked on the left: things to ask first ("Which programmes can I study here?"), the research areas as topics, quick replies, and a menu to start a new chat or show the panel wide, floating or hidden. They are the chat block's *Conversation* settings.
 
 ## Roles
 
 - **University staff**: departments, programmes, courses, researchers, research projects and publications.
 - **Faculty**: their research projects and publications (BibTeX import included), and the courses' descriptions.
-- **Student**: sees the university's pages and publications and talks to Professor Lulu.
+- **Student**: sees the university's pages and publications and talks to Professor Drop.
 
 ## Dashboards
 
@@ -57,12 +57,12 @@ drush site:install drupal_cms_installer installer_site_template_form.add_ons=uni
 ```
 
 The site opens in Gin, front and back, in the university's colors and logo, with
-the toolbar at the top and Professor Lulu's chat docked on the left of every
+the toolbar at the top and Professor Drop's chat docked on the left of every
 page (on a phone, in the page).
 
-## Professor Lulu, the University guide
+## Professor Drop, the University guide
 
-Professor Lulu, Lulu at university of the Avatar module (a round pink friend in a purple jacket and a big graduation cap), is the face, voice and eyes of the Drupal AI chatbot (DeepChat
+Professor Drop, the university's drop of Avatar Space (a friend of the Druplicon in a big graduation cap, as a boy or a girl), is the face, voice and eyes of the Drupal AI chatbot (DeepChat
 with the Avatar chat processor of [AI Avatar](https://www.drupal.org/project/ai_avatar)).
 Its mind is the site's default Drupal AI chat model: choose a provider and a
 model in *Configuration » AI » AI Settings* (or pick one on the avatar's page
