@@ -66,6 +66,9 @@ variables:
       - 'vendor/**/tests/**'
       - 'vendor/**/Tests/**'
       - 'vendor/**/docs/**'
+      # The avatars' 3D models and pictures: tens of megabytes no lint job reads.
+      - '$_WEB_ROOT/modules/contrib/**/models/**'
+      - '$_WEB_ROOT/modules/contrib/avatar*/images/**'
     name: artifacts-$CI_PIPELINE_ID-$CI_JOB_NAME_SLUG
     paths:
       - .
