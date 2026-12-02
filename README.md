@@ -62,7 +62,7 @@ page (on a phone, in the page).
 
 ## Professor Drop, the University guide
 
-Professor Drop, the university's drop of Avatar Space (a friend of the Druplicon in a big graduation cap, as a boy or a girl), is the face, voice and eyes of the Drupal AI chatbot (DeepChat
+Professor Drop, the university's drop of Avatar Space (a friend of the Druplicon in a big graduation cap, as a male or a female), is the face, voice and eyes of the Drupal AI chatbot (DeepChat
 with the Avatar chat processor of [AI Avatar](https://www.drupal.org/project/ai_avatar)).
 Its mind is the site's default Drupal AI chat model: choose a provider and a
 model in *Configuration » AI » AI Settings* (or pick one on the avatar's page
