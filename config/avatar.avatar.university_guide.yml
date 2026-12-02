@@ -41,6 +41,9 @@ abilities:
   memories: true
   memory_review: true
   memory_days: 365
+  board: true
+  videos: true
+  browser: true
 people:
   bundles:
     - researcher
