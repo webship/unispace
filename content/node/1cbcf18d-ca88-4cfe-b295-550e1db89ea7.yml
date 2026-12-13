@@ -40,7 +40,6 @@ default:
     -
       value: '<p>What helps students in their first year, and how to notice early when someone needs help.</p>'
       format: content_format
-      summary: ''
   field_department:
     -
       entity: f5e21fdf-2b33-4507-b317-e0041b3217e3

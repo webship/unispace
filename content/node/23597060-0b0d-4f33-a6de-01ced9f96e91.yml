@@ -36,7 +36,6 @@ default:
     -
       value: '<p>Statistics, machine learning and working with real data, ending with a research project.</p>'
       format: content_format
-      summary: ''
   field_degree:
     -
       value: master

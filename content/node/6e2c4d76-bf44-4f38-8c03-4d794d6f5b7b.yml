@@ -36,7 +36,6 @@ default:
     -
       value: '<p>How the climate works, how it is changing, and how to measure and model it.</p>'
       format: content_format
-      summary: ''
   field_degree:
     -
       value: master

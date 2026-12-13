@@ -37,7 +37,6 @@ default:
     -
       value: '<p>Writing your first programs: values, loops, functions and testing.</p>'
       format: content_format
-      summary: ''
   field_course_code:
     -
       value: 'CS 101'

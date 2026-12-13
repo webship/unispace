@@ -40,7 +40,6 @@ default:
     -
       value: '<p>Smaller machine learning models that need far less energy and do the same job.</p>'
       format: content_format
-      summary: ''
   field_department:
     -
       entity: 2d117d38-b04a-486a-8c98-09b2673d5449
