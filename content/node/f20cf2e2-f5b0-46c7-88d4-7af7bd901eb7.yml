@@ -29,7 +29,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Teaches programming and builds efficient computer systems.</p>
-      format: content_format
+      format: basic_html
   field_academic_title:
     - value: lecturer
   field_department:

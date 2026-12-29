@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Thermodynamics (ENG201), 6 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: ENG201
   field_credits:

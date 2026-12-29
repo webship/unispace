@@ -26,7 +26,7 @@ default:
     - value: true
   body:
     - value: <p>Human Anatomy (MED110), 10 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: MED110
   field_credits:

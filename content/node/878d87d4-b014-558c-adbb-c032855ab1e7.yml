@@ -33,4 +33,4 @@ default:
     - entity: e7183d89-e99a-5005-8f86-d7383692bf28
   field_about:
     - value: <p>Associate professor in Engineering.</p>
-      format: content_format
+      format: basic_html

@@ -2,17 +2,20 @@ name: 'University Space'
 description: 'A home on the web for a university: its departments, programmes, courses and researchers, its research projects and publications with their citations, and the University guide: an avatar that answers students, staff and visitors.'
 type: Site
 recipes:
-  - drupal_cms_site_template_base
-  # Drupal CMS's AI: AI agents, the AI dashboard, alt text, and the choice
-  # of amazee.ai, OpenAI or Anthropic as the provider.
-  - drupal_cms_ai
+  # Drupal core's administrator and content editor roles, the modules it
+  # recommends for maintenance and performance, and the Basic HTML text
+  # format of the space's content.
+  - core/recipes/administrator_role
+  - core/recipes/content_editor_role
+  - core/recipes/core_recommended_maintenance
+  - core/recipes/core_recommended_performance
+  - core/recipes/basic_html_format_editor
   # Webpage: the Webpage content type for the space's public and simple
   # pages, built with Display Builder, and a contact form.
   - modules/contrib/webpage/recipes/default
 # Every module whose configuration an action below changes is listed: recipe
 # validation does not count modules that come in as dependencies.
 install:
-  - klaro
   - block
   - datetime
   - link
@@ -41,6 +44,9 @@ install:
   - display_builder
   - webdashboard
   - toolbar
+  # Gin, the theme of the whole space, and its log-in page.
+  - gin
+  - gin_login
 config:
   strict: false
   # A recipe installs a module's simple configuration only: bibcite's
@@ -56,20 +62,11 @@ config:
     bibcite_import: '*'
     bibcite_export: '*'
   actions:
-    # The guide is the space's chat, for administrators too: Drupal AI's
-    # own Assistant chat is turned off. Drupal AI wires one chat a page, so
-    # with both, the guide would not start.
-    block.block.ai_chatbot:
-      setStatus: false
-    # The guide is how the space works: its chat loads without asking.
-    klaro.klaro_app.deepchat:
-      setProperties:
-        default: true
-        required: true
     # The administration theme, Gin, is the theme of the whole space.
     system.theme:
       simpleConfigUpdate:
         default: gin
+        admin: gin
     # The University Space logo and colors (Avatar Space), and the toolbar at
     # the top: the left of the page is the guide's chat.
     gin.settings:
@@ -84,13 +81,7 @@ config:
         # The front page is the dashboard of the person who is logged in.
         page.front: /admin/webdashboard
         page.403: /user/login
-    # The university's content is published as it is saved: the site starts
-    # with Page alone in the editorial workflow.
-    workflows.workflow.basic_editorial:
-      setProperties:
-        type_settings.entity_types.node:
-          - page
-    # Drupal CMS's content editors have a dashboard too. Administrators see
+    # The content editors have a dashboard too. Administrators see
     # every dashboard, theirs first.
     ?user.role.content_editor:
       grantPermissions:
@@ -105,10 +96,11 @@ config:
     webdashboard.settings:
       simpleConfigUpdate:
         redirect_after_login: true
+    # The space is private: people who are not signed in have no
+    # permissions, and are asked to sign in.
     user.role.anonymous:
       setProperties:
-        permissions:
-          - 'use klaro'
+        permissions: []
     user.role.university_staff:
       createIfNotExists:
         id: university_staff

@@ -31,4 +31,4 @@ default:
     - entity: 5cf9c4c3-46ff-51a5-abd0-dbb96ecc6d1f
   field_about:
     - value: <p>Lecturer in Business School.</p>
-      format: content_format
+      format: basic_html

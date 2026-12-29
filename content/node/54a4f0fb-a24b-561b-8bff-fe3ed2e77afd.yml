@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Foundations of Nursing Care (NUR120), 6 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: NUR120
   field_credits:

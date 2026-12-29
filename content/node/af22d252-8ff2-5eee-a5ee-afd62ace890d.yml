@@ -25,7 +25,7 @@ default:
     - value: true
   body:
     - value: <p>Deep Learning (AI520), 7 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: AI520
   field_credits:

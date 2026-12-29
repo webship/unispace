@@ -28,7 +28,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Studies sea-level rise and coastal flooding, and how cities can prepare for it.</p>
-      format: content_format
+      format: basic_html
   field_academic_title:
     - value: professor
   field_department:

@@ -35,7 +35,7 @@ default:
   field_about:
     -
       value: '<p>Teaching and research on the climate, oceans, cities and how people live with them.</p>'
-      format: content_format
+      format: basic_html
   field_head:
     -
       entity: fa1a1fc2-6ae8-4801-b6ee-55969869a894

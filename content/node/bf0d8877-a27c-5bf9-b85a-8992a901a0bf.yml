@@ -23,7 +23,7 @@ default:
     - value: true
   body:
     - value: <p>The Mechanical Engineering (BEng) programme of Engineering.</p>
-      format: content_format
+      format: basic_html
   field_degree:
     - value: bachelor
   field_department:

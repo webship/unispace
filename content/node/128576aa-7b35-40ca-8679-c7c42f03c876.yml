@@ -36,7 +36,7 @@ default:
   body:
     -
       value: '<p>Using technology in the classroom well: what helps learning and what gets in the way.</p>'
-      format: content_format
+      format: basic_html
   field_course_code:
     -
       value: 'ED 230'

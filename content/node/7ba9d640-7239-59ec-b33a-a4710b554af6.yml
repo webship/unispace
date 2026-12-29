@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Climate Data Lab (ENV330), 6 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: ENV330
   field_credits:

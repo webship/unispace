@@ -25,7 +25,7 @@ default:
     - value: true
   body:
     - value: <p>Principles of Management (BUS101), 6 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: BUS101
   field_credits:

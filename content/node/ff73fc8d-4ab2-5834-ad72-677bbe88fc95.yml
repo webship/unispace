@@ -33,4 +33,4 @@ default:
     - entity: 1bfe8020-e45d-5f4c-9b7a-acba7e5d3870
   field_about:
     - value: <p>Postdoc in Medicine and Health.</p>
-      format: content_format
+      format: basic_html

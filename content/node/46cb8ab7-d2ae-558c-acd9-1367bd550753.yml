@@ -23,7 +23,7 @@ default:
     - value: true
   body:
     - value: <p>The Finance (MSc) programme of Business School.</p>
-      format: content_format
+      format: basic_html
   field_degree:
     - value: master
   field_department:

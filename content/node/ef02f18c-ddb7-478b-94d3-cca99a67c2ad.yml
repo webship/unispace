@@ -28,7 +28,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Works on machine learning that uses less energy, and on learning analytics.</p>
-      format: content_format
+      format: basic_html
   field_academic_title:
     - value: associate_professor
   field_department:

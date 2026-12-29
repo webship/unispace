@@ -36,7 +36,7 @@ default:
   body:
     -
       value: '<p>The atmosphere, the oceans and the ice, and how they work together.</p>'
-      format: content_format
+      format: basic_html
   field_course_code:
     -
       value: 'CL 510'

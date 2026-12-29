@@ -28,7 +28,7 @@ default:
       langcode: en
   field_about:
     - value: <p>A doctoral candidate mapping flood risk along coasts with open data.</p>
-      format: content_format
+      format: basic_html
   field_academic_title:
     - value: doctoral_candidate
   field_department:

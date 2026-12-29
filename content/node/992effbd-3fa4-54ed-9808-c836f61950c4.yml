@@ -33,4 +33,4 @@ default:
     - entity: bef2b1d4-e050-5b9b-903b-c6d4fce5968d
   field_about:
     - value: <p>Assistant professor in Environmental Science.</p>
-      format: content_format
+      format: basic_html

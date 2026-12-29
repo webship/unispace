@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Corporate Finance (FIN501), 7 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: FIN501
   field_credits:

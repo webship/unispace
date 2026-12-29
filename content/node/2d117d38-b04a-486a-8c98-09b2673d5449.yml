@@ -35,7 +35,7 @@ default:
   field_about:
     -
       value: '<p>Teaching and research in programming, data, artificial intelligence and green computing.</p>'
-      format: content_format
+      format: basic_html
   field_head:
     -
       entity: ef02f18c-ddb7-478b-94d3-cca99a67c2ad

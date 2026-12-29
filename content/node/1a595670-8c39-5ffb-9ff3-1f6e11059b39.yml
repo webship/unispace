@@ -23,7 +23,7 @@ default:
     - value: true
   body:
     - value: <p>The Nursing (BSc) programme of Medicine and Health.</p>
-      format: content_format
+      format: basic_html
   field_degree:
     - value: bachelor
   field_department:

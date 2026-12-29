@@ -33,4 +33,4 @@ default:
     - entity: 496bf312-5871-5c59-84be-cce4fbaf2c2e
   field_about:
     - value: <p>Assistant professor in Computer Science.</p>
-      format: content_format
+      format: basic_html

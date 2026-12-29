@@ -29,7 +29,7 @@ default:
       langcode: en
   field_about:
     - value: <p>Researches how students learn online, and what helps first-year students succeed.</p>
-      format: content_format
+      format: basic_html
   field_academic_title:
     - value: assistant_professor
   field_department:

@@ -19,7 +19,6 @@ haddad
 hana
 infobars
 issn
-klaro
 kofi
 lindqvist
 lukas

@@ -35,7 +35,7 @@ default:
   body:
     -
       value: '<p>Programming, algorithms, data and artificial intelligence, with a project in every year.</p>'
-      format: content_format
+      format: basic_html
   field_degree:
     -
       value: bachelor

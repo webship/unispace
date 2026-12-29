@@ -33,4 +33,4 @@ default:
     - entity: 3a449917-e7d1-5e8b-a9ec-fd93f66e7711
   field_about:
     - value: <p>Lecturer in Education.</p>
-      format: content_format
+      format: basic_html

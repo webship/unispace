@@ -35,7 +35,7 @@ default:
   field_about:
     -
       value: '<p>Teacher education, and research on how people learn, at school and online.</p>'
-      format: content_format
+      format: basic_html
   field_head:
     -
       entity: 8efeaed0-203c-4e88-a277-832dae166875

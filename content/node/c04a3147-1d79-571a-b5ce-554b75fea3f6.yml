@@ -24,7 +24,7 @@ default:
     - value: true
   body:
     - value: <p>Teaching with Projects (EDU210), 5 credits.</p>
-      format: content_format
+      format: basic_html
   field_course_code:
     - value: EDU210
   field_credits:

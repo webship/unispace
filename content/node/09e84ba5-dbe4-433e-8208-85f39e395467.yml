@@ -36,7 +36,7 @@ default:
   body:
     -
       value: '<p>Models that learn from data, how to train them, and how to tell if they work.</p>'
-      format: content_format
+      format: basic_html
   field_course_code:
     -
       value: 'DS 520'

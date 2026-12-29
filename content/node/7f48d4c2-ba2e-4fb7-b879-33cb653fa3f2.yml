@@ -39,7 +39,7 @@ default:
   body:
     -
       value: '<p>Open maps of where coasts may flood in the next fifty years, made with cities that need them.</p>'
-      format: content_format
+      format: basic_html
   field_department:
     -
       entity: 761c02e0-865d-4e1e-a65a-1e15fa0e6be9

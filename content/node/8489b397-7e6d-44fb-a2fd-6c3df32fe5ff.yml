@@ -35,7 +35,7 @@ default:
   body:
     -
       value: '<p>How people learn and how to teach, with time in schools every year.</p>'
-      format: content_format
+      format: basic_html
   field_degree:
     -
       value: bachelor
