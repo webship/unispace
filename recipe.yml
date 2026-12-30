@@ -43,9 +43,10 @@ install:
   # The dashboards, built with Display Builder.
   - display_builder
   - webdashboard
-  - toolbar
-  # Gin, the theme of the whole space, and its log-in page.
-  - gin
+  # Navigation, the administration sidebar, Default Admin, the theme of the
+  # whole space, and Gin Login for its log-in page.
+  - navigation
+  - default_admin
   - gin_login
 config:
   strict: false
@@ -62,20 +63,16 @@ config:
     bibcite_import: '*'
     bibcite_export: '*'
   actions:
-    # The administration theme, Gin, is the theme of the whole space.
+    # Default Admin, Drupal core's administration theme, is the theme of the
+    # whole space.
     system.theme:
       simpleConfigUpdate:
-        default: gin
-        admin: gin
+        default: default_admin
+        admin: default_admin
     # The University Space logo and colors (Avatar Space), and the toolbar at
     # the top: the left of the page is the guide's chat.
-    gin.settings:
+    default_admin.settings:
       brandSpace: university
-      simpleConfigUpdate:
-        classic_toolbar: horizontal
-    avatar_space.settings:
-      simpleConfigUpdate:
-        top_toolbar: true
     system.site:
       simpleConfigUpdate:
         # The front page is the dashboard of the person who is logged in.
@@ -113,7 +110,7 @@ config:
         # Its dashboard, where its people land after they log in.
         - 'can view university_university_staff webdashboard'
         - 'access content'
-        - 'access toolbar'
+        - 'access navigation'
         - 'talk to avatars'
         - 'use avatar cameras'
         - 'access deepchat api'
@@ -178,7 +175,7 @@ config:
         # Its dashboard, where its people land after they log in.
         - 'can view university_faculty webdashboard'
         - 'access content'
-        - 'access toolbar'
+        - 'access navigation'
         - 'talk to avatars'
         - 'use avatar cameras'
         - 'access deepchat api'

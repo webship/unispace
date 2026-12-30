@@ -11,7 +11,7 @@ dependencies:
     - ai_chatbot
     - user
   theme:
-    - gin
+    - default_admin
 # The chat panel (AI Avatar): what to ask first, quick replies, and the
 # research areas as topics.
 third_party_settings:
@@ -26,8 +26,8 @@ third_party_settings:
       - 'No'
       - 'Tell me more'
     topics: research_area
-id: gin_university_chat
-theme: gin
+id: default_admin_university_chat
+theme: default_admin
 region: pre_content
 weight: 0
 provider: null

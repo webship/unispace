@@ -8,11 +8,15 @@ bibcite
 bibcite's
 bibtex
 citekey
+clinicchat
+clubchat
 deepchat
 demir
+devchat
 Druplicon
 echoai
 elevenlabs
+familyspace
 flyp
 García
 haddad
@@ -23,6 +27,7 @@ kofi
 lindqvist
 lukas
 mensah
+mglaman
 Natshah
 nodesource
 noor
@@ -38,4 +43,5 @@ saleh
 samir
 swiftshader
 webdashboard
+webform
 webship

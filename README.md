@@ -46,7 +46,7 @@ avatar and its AI: the chat is shown only to people who are logged in.
 
 ## Install
 
-University Space installs on Drupal core, or on the [Website](https://www.drupal.org/project/website)
+University Space installs on Drupal core 11.5 or 12, or on the [Website](https://www.drupal.org/project/website)
 project template (`drupal/website`); it can also be chosen in the Drupal CMS
 installer. Until its
 modules have stable releases, the template comes from its development release,
@@ -60,8 +60,25 @@ composer create-project drupal/recommended-project my-space
 cd my-space
 composer config minimum-stability dev
 composer config prefer-stable true
-composer require drupal/unispace:1.0.x-dev drush/drush
-vendor/bin/drush site:install ../recipes/unispace
+composer require drupal/unispace:1.0.x-dev
+```
+
+On Drupal 12, some contrib modules of the space have no Drupal 12 release
+yet: take them as the Website project template does, with Composer Drupal
+Lenient and Webship Patches, before the `composer require` above:
+
+```bash
+composer config --json extra.drupal-lenient.allowed-list '["drupal/ai_provider_anthropic","drupal/ai_provider_openai","drupal/field_group","drupal/gemini_provider","drupal/grok","drupal/smart_trim","drupal/webform"]'
+composer require mglaman/composer-drupal-lenient webship/patches
+```
+
+Then install Drupal with the Minimal profile (in the browser, or on Drupal
+11.5 with Drush 13: `composer require drush/drush:^13` and
+`vendor/bin/drush site:install minimal`) and apply the template with
+Drupal's own command line:
+
+```bash
+vendor/bin/dr recipe:apply ../recipes/unispace
 ```
 
 On Website, choose **University Space** among the site templates of the Webship
@@ -74,12 +91,11 @@ composer require drupal/unispace:1.0.x-dev
 vendor/bin/drush site:install webship installer_site_template_form.add_ons=unispace
 ```
 
-On Drupal core, the recipe path of `site:install` is relative to the Drupal
-root (`web/`).
+The recipe path of `recipe:apply` is relative to the Drupal root (`web/`).
 
-The site opens in Gin, front and back, in the university's colors and logo, with
-the toolbar at the top and Professor Drop's chat docked on the left of every
-page (on a phone, in the page).
+The site opens in Default Admin, Drupal core's administration theme, front
+and back, in the university's colors and logo, with the Navigation sidebar and Professor Drop's chat docked beside it on
+every page (on a phone, in the page).
 
 ## Professor Drop, the University guide
 
@@ -106,7 +122,7 @@ twelve courses with their codes, credits, semesters and lecturers, research
 projects, and the faculty: professors, associate and assistant professors,
 lecturers and a postdoc.
 
-Test users, with no password: log in as one with `drush uli NAME`, or set a
+Test users, with no password: log in as one with `vendor/bin/dr user:login --name=NAME`, or set a
 password first. Delete them, or block them, before the university goes live.
 
 - Faculty: `elena.rossi`, `samir.haddad`, `grace.okafor`, `noor.aziz`,
@@ -119,7 +135,7 @@ password first. Delete them, or block them, before the university goes live.
 
 The guide's chat needs one chat provider of Drupal AI. The template brings
 these with Composer, and installs none of them, so pick one under
-*Extend* (or `drush en <module>`), add its key under *Configuration > System >
+*Extend* (or `vendor/bin/dr ex:install <module>`), add its key under *Configuration > System >
 Keys*, and choose its models under *Configuration > AI > AI Default Settings*:
 
 - amazee.io (`ai_provider_amazeeio`)
@@ -143,7 +159,7 @@ settings.
 
 ## Requirements
 
-Drupal core 11.4 or 12, or the [Website](https://www.drupal.org/project/website) project template;
+Drupal core 11.5 or 12, or the [Website](https://www.drupal.org/project/website) project template;
 [Drupal AI](https://www.drupal.org/project/ai),
 [Avatar](https://www.drupal.org/project/avatar), [AI Avatar](https://www.drupal.org/project/ai_avatar),
 [Avatar Space](https://www.drupal.org/project/avatar_space), [Web Dashboard](https://www.drupal.org/project/webdashboard),
